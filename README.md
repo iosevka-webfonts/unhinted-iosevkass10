@@ -1,4 +1,4 @@
-# Unhinted Iosevkass10 WebFont 34.9.1
+# Unhinted Iosevkass10 WebFont 34.9.2
 
 ## How to use
 
